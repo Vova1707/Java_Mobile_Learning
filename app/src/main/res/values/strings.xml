@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">My_First_App</string>
+    <string name="textViewColor">Красный</string>
+    <string name="ButtonText">Нажмите на кнопку</string>
+    <string name="textViewCounter" align="center">1</string>
+</resources>
