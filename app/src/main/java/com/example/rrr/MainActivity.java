@@ -14,7 +14,6 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import org.w3c.dom.Text;
 
 public class MainActivity extends AppCompatActivity {
     int count = 1;
@@ -45,7 +44,7 @@ public class MainActivity extends AppCompatActivity {
                 count++;
                 if (count == 2){
                     textColor.setText("Оранжевый");
-                    textColor.setTextColor(R.color.orange);
+                    textColor.setTextColor(ContextCompat.getColor(view.getContext(), R.color.orange));
                 }
                 else if (count == 3){
                     textColor.setText("Жёлтый");
@@ -57,15 +56,15 @@ public class MainActivity extends AppCompatActivity {
                 }
                 else if (count == 5){
                     textColor.setText("Голубой");
-                    textColor.setTextColor(R.color.light_blue);
+                    textColor.setTextColor(ContextCompat.getColor(view.getContext(), R.color.light_blue));
                 }
                 else if (count == 6){
                     textColor.setText("Синий");
-                    textColor.setTextColor(R.color.blue);
+                    textColor.setTextColor(Color.BLUE);
                 }
                 else if (count == 7){
                     textColor.setText("Фиолетовый");
-                    textColor.setTextColor(R.color.purple);
+                    textColor.setTextColor(ContextCompat.getColor(view.getContext(), R.color.purple));
                 }
                 else{
                     count = 1;
